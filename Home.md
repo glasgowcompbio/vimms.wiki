@@ -4,7 +4,7 @@ Here are some useful notes on how to do things related to ViMMS.
 
 ##  1. Website
 
-The ViMMS website (vimms.xyz) is hosted on GitHub Pages for this repo. This can be configured from https://github.com/glasgowcompbio/vimms/settings/pages. It's written in markdown which is converted by Jekyll into static HTML pages. This happens automatically when the master branch is updated. 
+The ViMMS website (vimms.xyz) is hosted on GitHub Pages for this repo. This can be configured from [here](https://github.com/glasgowcompbio/vimms/settings/pages). The pages themselves are written in markdown which is converted by Jekyll into static HTML pages. This happens automatically whenever the `master` branch is updated. 
 
 The page structure is:
 - [README.md](https://github.com/glasgowcompbio/vimms/blob/master/README.md) (main)
@@ -16,7 +16,16 @@ The website uses this remote theme: [just-the-docs](https://just-the-docs.com/).
 
 ## 2. Domain Name
 
-The domain name vimms.xyz is paid by me (Joe). It's managed by [namecheap](https://www.namecheap.com). It's fairly cheap, only a few pounds per year, so I don't mind paying.
+The domain name [vimms.xyz](https://vimms.xyz) is paid by me (Joe). It's managed by [namecheap](https://www.namecheap.com). It's fairly cheap, only a few pounds per year, so I don't mind paying.
 
+## 3. Continuous Integration
+
+CI happens using GitHub Actions, which can be monitored [here](https://github.com/glasgowcompbio/vimms/actions). Whenever the `master` branch is updated, the `Vimms` workflow is run. This workflow yml file is defined [here](https://github.com/glasgowcompbio/vimms/blob/master/.github/workflows/python-package.yml). As you can see, it sets up a Python 3.9 environment, runs linting using flake8, then run all the unit tests.
+
+## 4. Project Documentation
+
+The project API documentation is hosted at [ReadTheDocs](https://readthedocs.org/projects/vimms) under my login (sorry!). This is set to automatically build whenever the `master` branch is updated. You can monitor the build status from the [Builds](https://readthedocs.org/projects/vimms/builds/) page, and also from the badge on the main repo page, e.g.
+
+<img width="466" alt="image" src="https://github.com/glasgowcompbio/vimms/assets/2523391/493a199e-aed0-466c-a3aa-5a4bea8e8722">
 
 

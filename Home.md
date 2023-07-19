@@ -28,8 +28,9 @@ The project API documentation is hosted at [ReadTheDocs](https://readthedocs.org
 
 ## 5. Running ViMMS on the instrument (Thermo Fusion)
 
-This is the tricky bit that I assume other team members are not really familiar.
+This is the tricky bit that I assume other team members are not really familiar. Here are detailed steps of how I usually do it:
 
-The first step is to contact Stefan Weidt at Glasgow Polyomics, and ask when the instrument is available. Stefan works closely with us since the start of the project, so he'd know what to do. 
+1. The first step is to contact Stefan Weidt at Glasgow Polyomics, and ask when the instrument is available. Stefan works closely with us since the start of the project, so he'd know what to do. If Stefan is not available, you might be able to ask for help from Clement Regnault, but he won't be familiar with how we've set things up. But otherwise Ronan could recommend suitable people at Polyomics who could help.
 
-If Stefan is not available, you might be able to ask for help from Clement Regnault, but he won't be familiar with how we've . But otherwise Ronan could recommend suitable people at Polyomics who could help.
+2. Once a suitable time is found, you need to prepare the codes to run. Usually this takes the form of a Jupyter notebook, although I don't see why a normal Python script wouldn't work too.
+

@@ -25,3 +25,11 @@ CI happens using GitHub Actions, which can be monitored [here](https://github.co
 ## 4. Project Documentation
 
 The project API documentation is hosted at [ReadTheDocs](https://readthedocs.org/projects/vimms) under my login (sorry!). This is set to automatically build whenever the `master` branch is updated. You can monitor the build status from the [Builds](https://readthedocs.org/projects/vimms/builds/) page, and also from the badge on the main repo page. 
+
+## 5. Running ViMMS on the instrument (Thermo Fusion)
+
+This is the tricky bit that I assume other team members are not really familiar.
+
+The first step is to contact Stefan Weidt at Glasgow Polyomics, and ask when the instrument is available. Stefan works closely with us since the start of the project, so he'd know what to do. 
+
+If Stefan is not available, you might be able to ask for help from Clement Regnault, but he won't be familiar with how we've . But otherwise Ronan could recommend suitable people at Polyomics who could help.

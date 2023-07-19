@@ -24,8 +24,4 @@ CI happens using GitHub Actions, which can be monitored [here](https://github.co
 
 ## 4. Project Documentation
 
-The project API documentation is hosted at [ReadTheDocs](https://readthedocs.org/projects/vimms) under my login (sorry!). This is set to automatically build whenever the `master` branch is updated. You can monitor the build status from the [Builds](https://readthedocs.org/projects/vimms/builds/) page, and also from the badge on the main repo page, e.g.
-
-<img width="466" alt="image" src="https://github.com/glasgowcompbio/vimms/assets/2523391/493a199e-aed0-466c-a3aa-5a4bea8e8722">
-
-
+The project API documentation is hosted at [ReadTheDocs](https://readthedocs.org/projects/vimms) under my login (sorry!). This is set to automatically build whenever the `master` branch is updated. You can monitor the build status from the [Builds](https://readthedocs.org/projects/vimms/builds/) page, and also from the badge on the main repo page. 
